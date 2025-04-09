@@ -1,0 +1,42 @@
+.ijobs_filter-box.center-form {
+    max-width: 943px;
+    margin: 0 auto;
+    float: none;
+}
+.ijobs_filter-box.center-form:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+@media only screen and (min-width:768px){
+	.ijobs_filter-box.center-form label {
+		margin-bottom:0;
+		padding-top: 6px;
+		
+	}	
+}
+.inner-profile-view .div-profile-container .inner-profile-data .user-details ul li {
+    color: #fff;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.inner-profile-view .div-profile-container .inner-profile-data h4 {
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 700;
+}
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.error{
+   color: red;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}

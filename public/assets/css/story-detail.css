@@ -1,0 +1,57 @@
+    .imagewrap {
+        float: right;
+        padding: 14px;
+    }
+
+    .imagewrapleft {
+        float: left;
+        padding: 14px;
+    }
+    img{
+    float: right;
+}
+
+    .faq-item {
+        margin: 0;
+        padding: 0;
+    }
+.title-bg.no-format, .title-bg.no-format a {
+   
+    font-family: Montserrat, sans-serif !important;
+    
+    
+}
+
+    .h5questions {
+        margin: 0;
+        font-size: 14px;
+        font-family: Montserrat, sans-serif !important;
+        line-height: 1.2;
+        margin-bottom: 9px;
+    }
+p{
+	font-family: Montserrat, sans-serif !important;
+	font-size: 13px !important;
+	line-height: 23px !important; 
+   color: #0b0a06 !important;
+}
+span{
+	font-family: Montserrat, sans-serif !important;
+	font-size: 13px !important;
+	line-height: 23px !important; 
+   color: #0b0a06 !important;
+}
+    .faq-body {
+        margin: 0;
+        padding: 0;
+        font-size: 13px;
+        font-family: Montserrat, sans-serif !important;
+        line-height: 1.4;
+        display: none;
+        /* Initially hide the answer */
+    }
+
+    /* Add space between FAQ items (optional) */
+    hr {
+        margin: 10px 0;
+    }

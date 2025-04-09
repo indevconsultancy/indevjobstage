@@ -1,0 +1,20 @@
+.inner-profile-view .div-profile-container .inner-profile-end > div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    background: rgb(30 64 103);
+    border-radius: 5px;
+    justify-content: center;
+    padding: 15px 20px;
+}
+
+element.style {
+}
+.inner-profile-view .div-profile-container .inner-profile-data .user-details ul li {
+    color: #fff;
+    position: relative;
+    margin-bottom: 10px;
+    /* margin-left: 90px; */
+    margin-right: 103px;
+}

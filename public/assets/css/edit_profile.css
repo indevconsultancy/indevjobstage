@@ -1,0 +1,115 @@
+  .ijobs_filter-box1 {
+   padding: 15px;
+   border-radius: 8px;
+   background-color: #2584b0;
+   font-size: 120%;
+   font-weight: bold;
+   padding: 8px;
+   color: #fff;
+   float: left;
+   width: 100%;
+   box-shadow: 0px 0px 10px rgb(0 0 0 / 10%);
+   }
+   .indev{
+   margin-left: 15%;
+   }
+   .alert-success{
+   margin-top:3%;
+   }
+   .captcha{
+   font-size: 25px;
+   background: #eee;
+   font-family: fantasy;
+   letter-spacing: 8px;
+   text-align: center;
+   border: none;
+   }
+   .danger-status{
+   margin-top: 3%;
+   }
+   .add-buttn{
+   width: 40px;
+   background: #09518e;
+   text-align: center;
+   border-radius: 5px;
+   cursor: pointer;
+   margin-top: 1px;
+   line-height: 34px;
+   color: white;
+   font-size: 22px;
+   display: inline-block;
+   }
+   .working-div{
+   padding:15px 20px;
+   border:1px solid #ccc;
+   margin-bottom:15px;
+   border-radius:4px;
+   }
+   .add-buttn.cancel{
+   background:#f00;
+   }
+   .adding-inputs .add-buttn{
+   margin-top:0
+   }
+   
+   
+.dummyUpload {
+    background-color: red;
+    color: white;
+    max-width: 173px;
+    margin-left: 174px;
+    margin-top: 11px;
+}
+.middle-form{
+	 width: 60%;
+    margin-left: 227px;
+}
+.middle-heading{
+	 width: 60%;
+    margin-left: 269px;
+}
+.has-feedback {
+    position: relative;
+   /* margin-right: 230px;
+     margin-top: -46px; */
+}
+.working-div {
+    padding: 15px 20px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+#fileLoader
+{
+    display:none;
+}
+#cvLoader
+{
+    display:none;
+}
+.cvUpload {
+    background-color: #09518e;
+    color: white;
+    max-width: 183px;
+    margin-left: 312px;
+    margin-top: 40px;
+}
+.right {
+    float: right!important;
+	font-size: 30px;
+}
+.inner-profile-view .div-profile-container .inner-profile-end > div {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    background: rgb(30 64 103);
+    border-radius: 5px;
+    justify-content: center;
+    padding: 15px 20px;
+}
+@media (min-width: 1000px)
+.col-lg-12 {
+    width: 70%;
+    margin-left: 161px;
+}

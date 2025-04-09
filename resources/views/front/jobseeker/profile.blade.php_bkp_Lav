@@ -1,0 +1,382 @@
+@extends('front.layouts.master')
+
+@section('title')Profile | stage.indevjobs.org @endsection
+
+
+@section('content')
+<style type="text/css">
+	
+</style>
+<div class="breadcrumb-bg">
+    <div class="container">
+        <div class=" breadcrumb-div mb-0  pl-0 pr-0">
+            <div>
+                <h4>My Profile</h4>
+            </div>
+            <div>
+                <div class="ijobs_tittle_breadcrumb_wrapper">
+                    <ul>
+                        <li><a href="index.php">Home</a> <i class="fa fa-angle-right"></i></li>
+                        <li>My Profile</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="profile-bg-sec">
+    <div class="container">
+        <div class=" profile-div mb-0">
+        </div>
+     </div>        
+</div>
+<style type="text/css">
+	.inner-profile-view{
+		background: #10345e;
+		padding: 20px 25px;
+		margin-bottom: 20px;
+		box-shadow: 0px 0px 10px rgb(0 0 0 / 13%);
+	}
+	.inner-profile-view .div-profile-container{
+		display: flex;
+		align-items: center;
+		
+	}
+	.inner-profile-view .div-profile-container .profile-img{
+		border-radius: 50%;
+		position: relative;
+		margin-bottom: 15px;
+	}
+	.inner-profile-view .div-profile-container .profile-img > div{
+		width: 90px;
+		height: 90px;
+		background: #ffffff;
+    	border: 3px solid #ffffff;
+		padding: 2px;
+		border-radius: 50%;
+		overflow: hidden;
+		display: block;
+		position: relative;
+	}
+	.inner-profile-view .div-profile-container .profile-img > div > img{
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		transform: scale(1.2);
+		border-radius: 50%;
+	}
+	.inner-profile-view .div-profile-container .profile-img > a {
+		position: absolute;
+		background: #fff;
+		width: 25px;
+		height: 25px;
+		text-align: center;
+		border-radius: 50%;
+		top: 0;
+		right: 0;
+	}
+	.inner-profile-view .div-profile-container .inner-profile-data{
+		width: 100%;
+	}
+	.inner-profile-view .div-profile-container .inner-profile-data h4{
+		font-size: 20px;
+		color: #ffffff;
+		font-weight: 700;
+		
+	}
+	.inner-profile-view .div-profile-container .inner-profile-data p{
+		color: #ffffff;		
+	}
+	.inner-profile-view .div-profile-container .inner-profile-data .user-details{
+		display: flex;
+	}
+	.inner-profile-view .div-profile-container .inner-profile-data .user-details ul{
+		margin-left: 26px;
+		margin-right: 26px;
+	}
+	.inner-profile-view .div-profile-container .inner-profile-data .user-details ul li{
+		color:#fff;
+		position: relative;
+		margin-bottom: 10px;
+	}
+	
+	.inner-profile-view .div-profile-container .inner-profile-data .user-details ul li i {
+		background: #fff;
+		padding: 2px;
+		width: 20px;
+		height: 20px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		color: #000;
+		text-align: center;
+		border-radius: 2px;
+		position: absolute;
+		left: -26px;
+	}
+	.inner-profile-view .div-profile-container .inner-profile-end > div{
+		display: flex;
+		flex-direction: column;
+		width: 100%;
+		align-items: center;
+		background: rgb(0 0 0 / 11%);
+		border-radius: 5px;
+		justify-content: center;
+		padding: 15px 20px;
+	}
+	.inner-profile-view .div-profile-container .inner-profile-end .buttons-div {
+		border-bottom: 1px solid #233e5e;
+		padding-bottom: 15px;
+		margin-bottom: 8px;
+		min-width: 226px;
+		text-align: center;
+
+	}
+	
+	
+	.profile-content-box .user-details ul{
+		margin-left: 26px;
+	}
+	.profile-content-box .user-details ul li{
+		color:#000;
+		position: relative;
+		margin-bottom: 10px;
+	}
+	
+	.profile-content-box .user-details ul li i {
+		background: #10345e;
+		padding: 2px;
+		width: 20px;
+		height: 20px;
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		color: #fff;
+		text-align: center;
+		border-radius: 2px;
+		position: absolute;
+		left: -26px;
+	}
+</style>
+<div class="bg-profile">
+	<div class="container">
+		<div class="row">
+			<div class="col-lg-12 col-md-12">
+				<div class="inner-profile-view">
+					<div class="div-profile-container">
+						
+						<div class="inner-profile-data">
+							<h4>{{ucfirst($users[0]->name)}}</h4>
+							<p>Date of Birth (Age): {!!date('d M Y', strtotime($users[0]->dob)) !!} (31 Years)</p>
+							<div class="user-details">
+								<ul>
+									<li>
+										<i class="fa fa-user"></i> Gender: Male
+									</li>
+									<li>
+										<i class="fa fa-map-marker"></i>Current City: {{$users[0]->address}}
+									</li>
+									
+								</ul>
+								<ul>
+									<li>
+										<i class="fa fa-whatsapp"></i> Whatsapp: {{$users[0]->phone}}
+									</li>
+									<li>
+										<i class="fa fa-envelope"></i>Email:  {{$users[0]->email}}
+									</li>
+								</ul>
+							</div>
+						</div>
+						<div class="inner-profile-end">
+							<div>
+								<div class="profile-img">
+									<div>
+										<img  src="{{ asset('assets')}}/images/jobseekers/{{$users[0]->pic }}"  alt="">
+									</div>
+									<a href="#"><i class="fa fa-camera"></i></a>							
+								</div>
+								<div class="buttons-div">
+									<a href="{{ url('/edit-profile/')."/".$users[0]->slug}}" class="btn btn-primary">Edit Profile</a>
+								</div>
+								
+								<a href="#" class="profile-view"><i class="fa fa-eye"></i> 22 Views</a>
+							</div>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+</div>
+<div class="bg-profile">
+<div class="container">
+	<div class="row">
+        <div class="col-lg-12 col-md-12">
+            <div class="ijobs_first_sidebar_main_wrapper  mt-0">
+                <div class="row">
+                    <div class="col-lg-12 col-md-12">
+                        <div class="ijobs_listing_left_sidebar_wrapper mb-0">
+                            <div class="row">
+                            	<div class="col-md-9">
+                                	<div class="profile-content-box">
+                                    	<div class="cc_featured_product_main_wrapper profile-page">
+                                            <div class="ijobs_hiring_heading_wrapper ijobs_job_post_heading_wrapper mb-3 float-none">
+                                                <h2>Education & Experience</h2>
+                                            </div>
+                                        </div>
+                                        <div class="user-details">
+											<ul>
+												<li>
+													<i class="fa fa-user"></i> Highest Qualification:<strong> B. Tech.</strong>
+												</li>
+												<li>
+													<i class="fa fa-map-marker"></i>Total Years of Experience:<strong> {{$users[0]->exp_name}}</strong>
+												</li>
+
+											</ul>
+										</div>
+                                        <div class="table-responsive">
+                                        	<table class="table table-striped ">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>Country</td>
+                                                        <td>{{$users[0]->country_name}}</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>state</td>
+                                                        <td>{{$stdata}}</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Address</td>
+                                                        <td>{{$users[0]->address}}</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Whatsapp</td>
+                                                        <td>{{$users[0]->phone}}</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Date of Birth</td>
+                                                        <td>{!!date('d M Y', strtotime($users[0]->dob)) !!}</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Skill Set</td>
+                                                        <td>{{$skill}}</td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                	<div class="profile-box ">
+                                    <?php /*?><div class="bookmark-flag">Bookmarked</div><?php */?>
+                                    	<div class="profile-img-box">
+                                        	<img  src="{{ asset('assets')}}/images/jobseekers/{{$users[0]->pic }}"  alt="">
+                                        </div>
+                                        <div class="profile-data-box">
+                                        	<h4>{{ucfirst($users[0]->name)}} <small>Experience: {{$users[0]->exp_name}}</small></h4>
+                                            <p><i class="fa fa-envelope"></i> {{$users[0]->email}}</p>
+                                            <div class="buttons-div">
+                                            	<a href="{{ url('/edit-profile/')."/".$users[0]->slug}}" class="btn btn-primary">Edit Profile</a> 
+                                            	<?php /*?><button type="button" class="btn btn-secondary">Bookmark Profile</button><?php */?>
+                                            </div>
+                                            <a href="#" class="profile-view"><i class="fa fa-eye"></i> 22 Views</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+           
+      
+
+
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <div class="ijobs_listing_left_sidebar_wrapper profile-page">
+                    <div class="row">
+                        <div class="col-md-12">
+                           <div class="cc_featured_product_main_wrapper profile-page pb-3">
+                                <div class="ijobs_hiring_heading_wrapper ijobs_job_post_heading_wrapper ">
+                                    <h2>Biodata</h2>
+                                </div>
+                                <?php /*?><a href="{{ url('/logout') }}" class="btn btn-primary pull-right">Logout</a><?php */?>
+                            </div>    
+							<td><a href="{{url('public/assets/cvs/'.$users[0]->cv)}}" class="btn btn-secondary">Download CV</a></td>                        
+                        </div>  
+                    </div>
+              
+		</div>
+
+<div class="ijobs_first_sidebar_main_wrapper">
+    <div class="container">
+        @if(session('status'))
+        <h4 class="alert alert-success">{{session('status')}}</h4>
+        @endif
+
+        <div class="row">
+            <div class="col-lg-12 col-md-12">
+                <div class="ijobs_listing_left_sidebar_wrapper profile-page">
+                    <div class="row">
+                        <div class="col-md-12">
+                           <div class="cc_featured_product_main_wrapper profile-page pb-3">
+                                <div class="ijobs_hiring_heading_wrapper ijobs_job_post_heading_wrapper ">
+                                    <h2>Jobs found by your skillset</h2>
+                                </div>
+                                <?php /*?><a href="{{ url('/logout') }}" class="btn btn-primary pull-right">Logout</a><?php */?>
+                            </div>                            
+                        </div>  
+                    </div>
+                   <div class="jobs">
+                      <div class="row">
+                      {{-- {{dd($total_jobbs[0][0])}} --}}
+					   @foreach ($total_jobbs as $job)
+                         <div class="col-md-4">
+                            <a href="{{ url('/jobs/')."/".$job[0]->slug}}">
+                                 <div class="job-box">
+								@php
+                                  $data = ( \Carbon\Carbon::parse($job[0]->closing_date) ) < (\Carbon\Carbon::now()) ;
+                               @endphp
+								<div class="job-box @if ($data==true){{'expired'}} @endif">	
+                                    <div class="job-data">
+                                        <div class="job-top">
+                                            <div class="job-img">
+
+									<!--	https://stage.indevjobs.org/public/storage/organization/-->
+												<img src="{{ asset('storage')}}/organization/{{ $job[0]->logo }}"/>
+												
+                                               <!--<img src="https://stage.indevjobs.org/public/storage/organization/img-1652083889-6278ccb138d83.png">-->
+                                            </div>
+                                            <div class="job-txt">
+                                                <h4>{!!$job[0]->title!!}</h4>
+                                                <p>{!!$job[0]->org_name!!}</p>
+                                            </div>
+                                        </div>
+                                        <p>Experience: {{$job[0]->exp}}</p>
+                                        <p>{{$job[0]->country_name}}, {{$job[0]->state_name}}</p>                                                
+                                    </div>
+                                    <div class="job-footer">
+                                        <p><span>Apply By:</span> <span>{!!date('d M Y', strtotime($job[0]->closing_date))!!}</span></p>
+                                    </div>
+                                 </div>
+</div>
+                              </a>
+                          </div>
+						  @endforeach
+                      </div>
+                
+                    </div>
+                </div>               
+            </div>
+        </div>
+    </div>
+</div>
+</div>
+  </div>
+    </div>
+	 </div>
+@endsection

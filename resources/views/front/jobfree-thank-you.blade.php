@@ -1,0 +1,71 @@
+@extends('front.layouts.master')
+@section('content')
+<style>
+   .invalid-feedback {
+      color: red;
+   }
+
+   .fade {
+      opacity: 1;
+   }
+
+   .submit-button {
+      background: #f00;
+      border: 1px solid #f00;
+      border-radius: 3px;
+      padding: 6px 15px;
+      color: #fff;
+      min-width: 80px;
+      transition: all .3s ease-in-out;
+      margin-left: 91%;
+   }
+</style>
+<div class="breadcrumb-bg">
+   <div class="container">
+      <div class=" breadcrumb-div mb-0">
+         <div>
+            <h4>Thank You</h4>
+         </div>
+         <div>
+            <div class="ijobs_tittle_breadcrumb_wrapper">
+               <ul>
+                  <li><a href="https://indevjobs.org/">Home</a> <i class="fa fa-angle-right"></i></li>
+                  <li><a href="https://indevjobs.org/job-posting">Job Posting</a> <i class="fa fa-angle-right"></i></li>
+                  <li>Thank You</li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </div>
+</div>
+<div class="ijobs_first_sidebar_main_wrapper">
+   <div class="container">
+      <div class="row">
+         <div class="col-lg-7 col-md-7 col-sm-12 col-xs-12">
+            <div class="ijobs_listing_left_sidebar_wrapper" style="margin-left: 38%;">
+                  <div class="card-body p-4">
+                     <div class="success-checkmark">
+                        <div class="check-icon">
+                           <span class="icon-line line-tip"></span>
+                           <span class="icon-line line-long"></span>
+                           <div class="icon-circle"></div>
+                           <div class="icon-fix"></div>
+                        </div>
+                     </div>
+                     <p class="text-center"><strong class="text-success mb-3"></strong></p>
+                     <h1 class="fw-bold text-center">Job Posted Successfully!</h1><br>
+                     <strong class="text-center d-block">Thank you for posting your job opportunity with us.</strong>
+                     <span class="text-center d-block">Want to post another job? <a href="/products/post-a-job" style="color:blue;">Post Job</a></span>
+                  </div>
+            </div>
+            <!-- /.card-body -->
+            <!-- /.card -->
+            <!-- Modal for City -->
+
+         </div>
+      </div>
+   </div>
+</div>
+<script src="{{ asset('assets/admin/plugins/ckeditor/ckeditor.js')}}"></script>
+
+@endsection
